@@ -1,10 +1,10 @@
 # 123台球
 
-中式八球游戏。alpha.20 公开试玩提供浏览器和 Windows x64 版本，免登录。
+中式八球游戏。alpha.21 公开试玩提供浏览器和 Windows x64 版本，免登录。
 
-[在线试玩](https://mootra.github.io/pool3d/play/alpha20/) · [下载 Windows 试玩](https://github.com/Mootra/pool3d/releases/download/v1.0.0-alpha.20/pool3d-windows-x64.zip)
+[在线试玩](https://mootra.github.io/pool3d/play/alpha21/) · [下载 Windows 试玩](https://github.com/Mootra/pool3d/releases/download/v1.0.0-alpha.21/pool3d-windows-x64.zip)
 
-![人机对战的全桌视角，球桌上为待开球的母球和十五颗目标球](docs/media/training.webp)
+![人机对战的全桌视角，球桌上为待开球的母球和十五颗目标球](docs/media/training-21.png)
 
 ## 关于本仓库
 
@@ -14,16 +14,16 @@
 
 - 离线人机对战。开球前在首页选择 2D 全桌或 3D 第一人称，再选三档 AI 难度。局中切换难度可保留当前球局。
 - 击球练习。可选中袋直球、底袋切球、贴库长球，也可以自定义摆球。
-- 首杆引导、四种画面主题，以及重新调整的球号和记分牌。
+- 黑八开场衔接实景球桌。新版选赛菜单和记分牌配合首杆引导，设置里可更换四种球房主题。
 
 ## 完整版
 
-完整版在试玩内容之外提供：
+完整版另有以下功能。
 
-- 联机对战：预建账号、四张球桌、邀请与准备。
-- 对局恢复：断线后保留座位两分钟，重新登录可接回原局。
-- 在线战绩：仅统计双方登录的联机对局，每局记录一次。
-- 球房与聊天：四种球房主题、菜单音乐、对局内聊天。
+- 预建账号可在四张球桌中选桌，邀请好友准备开局。
+- 断线后保留座位两分钟，重新登录可接回原局。
+- 在线战绩仅统计双方登录的联机对局，每局记录一次。
+- 对局中可以与好友聊天。
 
 完整版不公开下载，不提供公开匹配、注册或排位。
 
@@ -32,7 +32,7 @@
 ## 下载
 
 - 浏览器使用桌面 Chrome 或 Edge，搭配鼠标和键盘。
-- Windows x64 完整解压后运行 `pool3d.exe`，免安装。[版本下载页](https://github.com/Mootra/pool3d/releases/tag/v1.0.0-alpha.20)
+- Windows x64 请完整解压 ZIP，运行 `123台球.exe`，并保留同目录的 `runtime` 文件夹。[版本下载页](https://github.com/Mootra/pool3d/releases/tag/v1.0.0-alpha.21)
 
 ## 许可
 

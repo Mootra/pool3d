@@ -1,6 +1,6 @@
 {
-  "release_tag": "v1.0.0-alpha.20",
+  "release_tag": "v1.0.0-alpha.21",
   "asset": "pool3d-web.zip",
-  "site_path": "play/alpha20",
-  "archive_sha256": "74adfd9c987c1509a7bac4043cd46985d7b37f05db10e9b65232051182d3ac25"
+  "site_path": "play/alpha21",
+  "archive_sha256": "83d9b1219b444b9cabcacc45c2f53ca6b9bd31efa60ba42ff4157f84ffca320f"
 }
